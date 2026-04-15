@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTROLLER</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='_utility.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='controller.css') }}">
+</head>
+
+<body>
+    <main class="main ">
+        <div class="controller row gap-20 h-sb p-20 h-screen">
+            <div class="left-control grid gap-12">
+                <div class="top center">
+                    <span class="symbol bg-card p-12 rounded-8" id="scrollUp">keyboard_arrow_up</span>
+                </div>
+
+                <div class="middle center gap-12">
+                    <span class="symbol bg-card p-12 rounded-8" id="scrollLeft">keyboard_arrow_left</span>
+                    <span class="symbol bg-card p-12 rounded-8" id="clickSingle">trackpad_input</span>
+                    <span class="symbol bg-card p-12 rounded-8" id="scrollRight">keyboard_arrow_right</span>
+                </div>
+
+                <div class="bottom center">
+                    <span class="symbol bg-card p-12 rounded-8" id="scrollDown">keyboard_arrow_down</span>
+                </div>
+            </div>
+
+            <div class="trackpad bg-card rounded-16"></div>
+            <div class="right-control grid gap-12">
+                <div class="top center">
+                    <span class="symbol bg-card p-12 rounded-8" id="clickDouble">trackpad_input_2</span>
+                </div>
+
+                <div class="middle center">
+                    <span class="symbol bg-card p-12 rounded-8" id="clickRight">right_click</span>
+                </div>
+
+                <div class="bottom center">
+                    <span class="symbol bg-card p-12 rounded-8" id="toggleFullScreen">fullscreen</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"
+        integrity="sha512-q/dWJ3kcmjBLU4Qc47E4A9kTB4m3wuTY7vkFJDTZKjTs8jhyGQnaUrxa0Ytd0ssMZhbNua9hE+E7Qv1j+DyZwA=="
+        crossorigin="anonymous"></script>
+    <script src="{{ url_for('static', filename='controller.js') }}"></script>
+</body>
+
+</html>

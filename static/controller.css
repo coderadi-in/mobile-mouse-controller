@@ -1,0 +1,8 @@
+.main .left-control,
+.main .right-control { flex: 1; }
+
+.main .trackpad {
+    aspect-ratio: 3 / 2;
+    width: 100%;
+    flex: 3;
+}
